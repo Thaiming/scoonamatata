@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://parking.scoonamatata.com/sitemap.xml
